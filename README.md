@@ -1,4 +1,24 @@
-## Hi there 👋
+
+# Hallo, ich bin Aymane Badaoui 👋
+
+## Über mich
+
+- 🎓 OFPPT – Digitale Infrastruktur, Systeme und Netzwerke (2. Ausbildungsjahr)
+- 🎯 Berufsziel: Fachinformatiker für Systemintegration – Ausbildung 2027
+- 🌍 Marokko
+- 🇩🇪 Deutsch: ÖSD B2
+
+## Technische Lernbereiche
+
+- Netzwerktechnik – Cisco
+- Windows Server – Active Directory, DNS und DHCP
+- Linux-Administration
+- Python und Automatisierung
+- IT-Sicherheit
+
+## IT-Portfolio
+
+Hier dokumentiere ich schrittweise meine selbst durchgeführten IT-Laborprojekte und praktischen Übungen.
 
 <!--
 **badayman-blip/badayman-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
