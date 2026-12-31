@@ -1,4 +1,4 @@
-
+![IT-Infrastruktur und Netzwerke](./banner.png)
 # Hallo, ich bin Aymane Badaoui 👋
 
 ## Über mich
